@@ -1,0 +1,69 @@
+<div class="tasks-page">
+
+<h2>جميع المهام</h2>
+
+<input
+type="text"
+placeholder="بحث عن مهمة..."
+[(ngModel)]="search">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>المهمة</th>
+<th>المتدرب</th>
+<th>المسار</th>
+<th>الأولوية</th>
+<th>الحالة</th>
+<th>إجراءات</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr *ngFor="let task of tasks;let i=index">
+
+<td>{{task.title}}</td>
+
+<td>{{task.trainee}}</td>
+
+<td>{{task.track}}</td>
+
+<td>
+
+<span
+class="priority"
+[ngClass]="task.priority">
+
+{{task.priority}}
+
+</span>
+
+</td>
+
+<td>{{task.status}}</td>
+
+<td>
+
+<button class="edit-btn" (click)="editTask(i)">
+    ✏️ تعديل
+</button>
+
+<button class="delete-btn" (click)="deleteTask(i)">
+    🗑 حذف
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>

@@ -1,0 +1,34 @@
+<div class="statistics">
+
+    <h2>إحصائيات المشروع</h2>
+
+    <div class="stats-grid">
+
+        <div class="stat-card total">
+            <h3>إجمالي المهام</h3>
+            <p>{{ tasks.length }}</p>
+        </div>
+
+        <div class="stat-card completed">
+            <h3>المهام المكتملة</h3>
+            <p>{{ completed }}</p>
+        </div>
+
+        <div class="stat-card progress">
+            <h3>قيد التنفيذ</h3>
+            <p>{{ progress }}</p>
+        </div>
+
+        <div class="stat-card pending">
+            <h3>لم تبدأ</h3>
+            <p>{{ pending }}</p>
+        </div>
+
+        <div class="stat-card late">
+            <h3>المهام المتأخرة</h3>
+            <p>{{ lateTasks }}</p>
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,76 @@
+<div class="modal-backdrop">
+  <div class="modal-content">
+    <div class="modal-header">
+      <h2>{{ taskEdit ? 'Edit Task' : 'Add New Task' }}</h2>
+      <button class="close-btn" (click)="closeModal()">×</button>
+    </div>
+
+    <form (submit)="saveTask()">
+
+      <div class="form-group">
+        <label for="title">Task Title</label>
+        <input 
+          type="text" 
+          id="title" 
+          [(ngModel)]="task.title" 
+          name="title" 
+          required 
+          placeholder="Enter task title">
+      </div>
+
+      <div class="form-group">
+        <label for="trainee">Trainee Name</label>
+        <input 
+          type="text" 
+          id="trainee" 
+          [(ngModel)]="task.trainee" 
+          name="trainee" 
+          required 
+          placeholder="Enter trainee name">
+      </div>
+
+      <div class="form-group">
+        <label for="track">Track</label>
+        <select id="track" [(ngModel)]="task.track" name="track">
+          <option value="Frontend">Frontend</option>
+          <option value="Backend">Backend</option>
+          <option value="UI/UX">UI/UX</option>
+          <option value="Fullstack">Fullstack</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="priority">Priority</label>
+        <select id="priority" [(ngModel)]="task.priority" name="priority">
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="deadline">Deadline</label>
+        <input 
+          type="date" 
+          id="deadline" 
+          [(ngModel)]="task.deadline" 
+          name="deadline" 
+          required>
+      </div>
+
+      <div class="form-group">
+        <label for="status">Status</label>
+        <select id="status" [(ngModel)]="task.status" name="status">
+          <option value="Pending">Pending</option>
+          <option value="In Progress">In Progress</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn-cancel" (click)="closeModal()">Cancel</button>
+        <button type="submit" class="btn-save">Save Task</button>
+      </div>
+    </form>
+  </div>
+</div>

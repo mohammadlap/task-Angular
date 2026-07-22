@@ -1,0 +1,96 @@
+.dashboard{
+    padding:10px;
+}
+
+.welcome-card{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:#fff;
+    border-radius:16px;
+    padding:30px;
+    margin-bottom:25px;
+    box-shadow:0 10px 25px rgba(37,99,235,.25);
+}
+
+.welcome-card h1{
+    margin:0;
+    font-size:30px;
+}
+
+.welcome-card p{
+    margin-top:10px;
+    opacity:.9;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-bottom:25px;
+}
+
+.card{
+    background:#fff;
+    padding:22px;
+    border-radius:16px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card h3{
+    margin:0;
+    color:#64748b;
+    font-size:16px;
+}
+
+.card h2{
+    margin-top:15px;
+    font-size:34px;
+}
+
+.blue{
+    border-left:6px solid #2563eb;
+}
+
+.green{
+    border-left:6px solid #22c55e;
+}
+
+.orange{
+    border-left:6px solid #f59e0b;
+}
+
+.red{
+    border-left:6px solid #ef4444;
+}
+
+.progress-card{
+    background:#fff;
+    padding:25px;
+    border-radius:16px;
+    box-shadow:0 6px 18px rgba(0,0,0,.08);
+}
+
+.progress-title{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.progress-bar{
+    width:100%;
+    height:12px;
+    background:#e5e7eb;
+    border-radius:30px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    height:100%;
+    background:#2563eb;
+    transition:.5s;
+}
